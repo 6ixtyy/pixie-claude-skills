@@ -33,6 +33,31 @@ Use [docker](https://docs.docker.com/engine/install) to build the project:
 docker run --rm -v $PWD:/project -w /project -e HOME=/tmp espressif/idf idf.py build
 ```
 
+Recent Updates (March 2026)
+---------------------------
+
+The `components/firefly-display/examples/test-app` project now includes a
+multi-app workflow for quick experiments on Pixie.
+
+- One-command app switching with `pixie.sh list|build|flash`.
+- Separate app modules for:
+  - `handshake`
+  - `template`
+  - `valentine`
+  - `ble_demo`
+  - `snake`
+  - `btc_chart`
+- BLE market demo app (`btc_chart`) that renders BTC price + market cap with
+  an on-device mini chart.
+
+Quick start:
+```sh
+cd components/firefly-display/examples/test-app
+./pixie.sh list
+./pixie.sh flash snake
+./pixie.sh flash btc_chart
+```
+
 Troubleshooting
 ---------------
 
