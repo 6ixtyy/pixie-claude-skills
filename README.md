@@ -11,6 +11,12 @@ Clone this repo, run the installer, and start building firmware apps with Claude
 - **BLE bridge tools** — send messages to the Pixie from your computer over Bluetooth
 - **One-command install** — skills are copied to your Claude Code config automatically
 
+## Recent Activity (March 2026)
+
+- Added `snake` app with 2-button controls (Button 1 = turn left, Button 4 = turn right).
+- Added `btc_chart` app with a terminal-style BTC market UI and mini chart.
+- Added Mac BTC sender utility for `/btc <MCAP> <PRICE>` payload updates over BLE.
+
 ## Prerequisites
 
 - [Docker](https://www.docker.com/) (for ESP-IDF build environment)
@@ -132,6 +138,8 @@ pixie-claude-skills/
 | `template` | Minimal starter — copy this for new apps |
 | `valentine` | Animated hearts with theme cycling |
 | `ble_demo` | BLE text/color/button control via phone |
+| `snake` | Snake game with two-button steering |
+| `btc_chart` | BTC price + market cap terminal-style chart |
 
 ## Manual Commands
 
@@ -149,6 +157,10 @@ cd firmware
 
 # Flash with explicit port
 ./pixie.sh flash ble_demo /dev/cu.usbmodem101
+
+# New apps
+./pixie.sh flash snake
+./pixie.sh flash btc_chart
 ```
 
 ## BLE Quick Start
